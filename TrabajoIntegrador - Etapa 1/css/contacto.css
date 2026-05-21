@@ -1,0 +1,113 @@
+/* Estilos específicos de la página contacto */
+
+.contact-card {
+    max-width: 840px;
+    margin: 30px auto;
+    padding: 32px;
+    background-color: rgba(255, 255, 255, 0.96);
+    border-radius: 24px;
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(34, 34, 34, 0.08);
+}
+
+.contact-header {
+    text-align: left;
+    margin-bottom: 24px;
+}
+
+.contact-header h1 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    color: #111;
+}
+
+.contact-header p {
+    margin: 0;
+    color: #4f5d70;
+    line-height: 1.6;
+}
+
+.contact-form {
+    text-align: left;
+    display: grid;
+    gap: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-group label {
+    font-weight: 700;
+    color: #1f2937;
+    font-size: 0.95rem;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    border: 1px solid #cbd5e1;
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-size: 0.95rem;
+    resize: vertical;
+}
+
+.contact-form textarea {
+    min-height: 140px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #2daa1c;
+    box-shadow: 0 0 0 4px rgba(45, 170, 28, 0.14);
+}
+
+/* Form validation styles */
+.contact-form.was-validated input:invalid,
+.contact-form.was-validated textarea:invalid {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+.contact-form.was-validated input:invalid:focus,
+.contact-form.was-validated textarea:invalid:focus {
+    border-color: #dc2626;
+    box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.12);
+}
+
+.contact-submit {
+    align-self: flex-start;
+    min-width: 180px;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 14px;
+    background-color: #2daa1c;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.22s ease, background-color 0.22s ease;
+}
+
+.contact-submit:hover {
+    transform: translateY(-1px);
+    background-color: #1f7d11;
+}
+
+@media (max-width: 820px) {
+    .contact-card {
+        padding: 24px;
+        margin: 20px;
+    }
+
+    .contact-submit {
+        width: 100%;
+        min-width: auto;
+    }
+}

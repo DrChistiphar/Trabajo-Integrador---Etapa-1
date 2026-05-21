@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Integrador: Etapa 1</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+    
+    <header>
+        <div class="header-left">
+            <div id="logo">
+                <img src="img/HackerMan.png" alt="Logo">
+            </div>
+            <nav class="header-nav">
+                <ul>
+                    <li> <a href="./index.html">Inicio</a> </li>
+                    <li> <a href="./alta.html">Alta</a> </li>
+                    <li> <a href="./carrito.html">Carrito</a> </li>
+                    <li> <a href="./contacto.html">Contacto</a> </li>
+                    <li> <a href="./nosotros.html">Nosotros</a> </li>
+                    <li> <a href="./otra.html">Otros</a> </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-center">
+            <div id="barra-busqueda">
+                <form action="#">
+                    <input type="text" placeholder="Buscar productos, marcas y más...">
+                    <button type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+        <div class="header-right">
+            <div id="boton-carrito">
+                <a href="./carrito.html">Carrito</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="contact-card">
+            <div class="contact-header">
+                <h1>Formulario de Contacto</h1>
+                <p>Escribinos tu nombre, email y un comentario adicional. Te respondemos a la brevedad.</p>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <div class="input-group">
+                    <label for="nombre">Nombre</label>
+                    <input id="nombre" type="text" name="nombre" placeholder="Tu nombre completo" required minlength="3" maxlength="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" name="email" placeholder="tu@email.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="comentario">Comentario adicional</label>
+                    <textarea id="comentario" name="comentario" rows="5" placeholder="Escribí tu mensaje aquí..." required minlength="10" maxlength="1000"></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">Enviar mensaje</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>HackerMan Componentes</h3>
+                <p>Si tenes inquietudes, no dudes en contactarnos.</p>
+            </div>
+            <div class="footer-info">
+                <p>Tel: +54 11 0000 0000</p>
+                <p>Email: contacto@hackerman.com</p>
+                <p>Av. Fantasía 1234, Buenos Aires</p>
+                <p>Horario: Lun a Vie, 09:00 - 18:00</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/contacto.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

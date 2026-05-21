@@ -1,0 +1,46 @@
+﻿/* Página de inicio */
+main {
+    height: auto;
+    background-color: #E9EDF2;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Título principal de la página inicio */
+h1 {
+    text-align: left;
+}
+
+/* Imagenes dentro de secciones */
+section img {
+    width: 150px;
+    margin-bottom: 15px;
+}
+
+/* Estilos de tarjeta de sección */
+section {
+    border: 1px solid rgb(0, 0, 0);
+    width: 250px;
+    padding: 15px;
+    margin: 15px;
+    background-color: rgb(132, 160, 187);
+    color: white;
+    border-radius: 15px;
+}
+
+section h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.section-cards-header h1 {
+    color: rgb(0, 0, 0);
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+section p {
+    text-align: left;
+    margin-bottom: 10px;
+}
